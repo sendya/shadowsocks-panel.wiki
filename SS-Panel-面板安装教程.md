@@ -1,4 +1,4 @@
-## 安装教程
+
 将最新的 `releases` 下载并解压  
 复制一份 `./Data/Config.simple.php` 为 `./Data/Config.php`  
 ```bash
