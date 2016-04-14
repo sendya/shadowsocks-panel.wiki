@@ -1,5 +1,8 @@
-
-目录导航：
+Shadowsocks Panel Wiki
+======================
+  
+  
+**目录导航：**
 
 
 > * [shadowsocks-panel 安装教程](https://github.com/sendya/shadowsocks-panel/blob/dev/README.md)  
