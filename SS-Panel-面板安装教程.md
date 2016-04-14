@@ -17,7 +17,7 @@ vim ./Data/Config.php
 php index.php install
 ```
 请将`nginx`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
-[nginx 配置例子](#setNginx)
+[Nginx 配置例子](#set-nginx)
 
 配置`nginx`伪静态规则
 ```nginx
@@ -32,3 +32,24 @@ $ crontab -l
 $ * * * * * /usr/bin/curl https://domain.com/cron
 # 保存退出
 ```
+
+其他
+-----
+<a href="#set-nginx" id="#set-nginx">nginx 配置例子</a>
+```nginx
+server{
+    listen 80;
+    server_name sscat.it www.sscat.it;
+    access_log /home/wwwlogs/sscat_nginx.log combined;
+    index index.html index.htm index.php;
+    
+    if (!-e $request_filename) {
+        rewrite (.*) /index.php last;
+    }
+	root /home/wwwroot/shadowsocks-panel/Public;
+	location ~ .*\.(php|php5)?$  {
+        fastcgi_pass 127.0.0.1:9000;
+        fastcgi_index index.php;
+        include fastcgi.conf;
+    }
+}
