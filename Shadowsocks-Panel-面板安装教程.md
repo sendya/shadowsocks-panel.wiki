@@ -1,0 +1,34 @@
+## 安装教程
+将最新的 `releases` 下载并解压  
+复制一份 `./Data/Config.simple.php` 为 `./Data/Config.php`  
+```bash
+# 下载
+$ wget https://github.com/sendya/shadowsocks-panel/releases/download/sspanel-v1.02/shadowsocks-panel.zip
+# 解压到 /home/wwwroot/shadowsocks-panel/
+$ unzip -o -d /home/wwwroot/shadowsocks-panel/ shadowsocks-panel.zip
+$ cd /home/wwwroot/shadowsocks-panel/
+$ cp ./Data/Config.simple.php ./Data/Config.php
+# 设定 Data 目录读写权限
+chmod -R 777 ./Data/
+# 配置数据库名及数据库账户密码
+vim ./Data/Config.php
+
+# 开始执行自动安装
+php index.php install
+```
+请将`nginx`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
+[nginx 配置例子](#setNginx)
+
+配置`nginx`伪静态规则
+```nginx
+if (!-e $request_filename) {
+    rewrite (.*) /index.php last;
+}
+```
+
+配置`CRON`计划任务
+```bash
+$ crontab -l
+$ * * * * * /usr/bin/curl https://domain.com/cron
+# 保存退出
+```
