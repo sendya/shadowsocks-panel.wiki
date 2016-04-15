@@ -54,7 +54,7 @@ server{
         include fastcgi.conf;
     }
 }
-
+```
 <a href="#composer-cdn">composer 国内源</a>
 
 在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载..
