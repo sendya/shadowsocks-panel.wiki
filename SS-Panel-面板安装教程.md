@@ -16,6 +16,7 @@ vim ./Data/Config.php
 # 开始执行自动安装
 php index.php install
 ```
+
 请将`nginx`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
 [Nginx 配置例子](#set-nginx)
 
@@ -53,3 +54,16 @@ server{
         include fastcgi.conf;
     }
 }
+
+<a href="#composer-cdn">composer 国内源</a>
+
+在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载..
+```json
+,
+   "repositories": {
+    "packagist": {
+       "type": "composer",
+        "url": "http://packagist.phpcomposer.com"
+    }
+   }
+```
