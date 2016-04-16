@@ -1,6 +1,5 @@
 
 将最新的 `releases` 下载并解压  
-复制一份 `./Data/Config.simple.php` 为 `./Data/Config.php`  
 ```bash
 # 下载
 $ wget https://github.com/sendya/shadowsocks-panel/releases/download/sspanel-v1.02/shadowsocks-panel.zip
@@ -17,7 +16,7 @@ vim ./Data/Config.php
 php index.php install
 ```
 
-请将`nginx`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
+请将`nginx`/`apache`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
 [Nginx 配置例子](#set-nginx)
 
 配置`nginx`伪静态规则
@@ -26,6 +25,15 @@ if (!-e $request_filename) {
     rewrite (.*) /index.php last;
 }
 ```
+配置`apache`伪静态规则
+```apache
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
+```
+
 
 配置`CRON`计划任务
 ```bash
