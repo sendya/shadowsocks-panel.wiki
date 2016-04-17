@@ -2,7 +2,7 @@
 将最新的 `releases` 下载并解压  
 ```bash
 # 下载
-$ wget https://github.com/sendya/shadowsocks-panel/releases/download/sspanel-v1.02/shadowsocks-panel.zip
+$ wget https://github.com/sendya/shadowsocks-panel/releases/download/sspanel-v1.03/shadowsocks-panel.zip
 # 解压到 /home/wwwroot/shadowsocks-panel/
 $ unzip -o -d /home/wwwroot/shadowsocks-panel/ shadowsocks-panel.zip
 $ cd /home/wwwroot/shadowsocks-panel/
