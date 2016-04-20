@@ -12,4 +12,16 @@ Shadowsocks Panel Wiki
 
 欢迎各位对 Wiki 的补充，代码问题/Bug 提交，新功能追加，意见等。
  
-如果对本项目框架感兴趣，欢迎关注：[KK-Framework(A lighter php framework)](https://github.com/kookxiang/KK-Framework)
+如果对本项目框架感兴趣，欢迎关注：[KK-Framework(A lighter php framework)](https://github.com/kookxiang/KK-Framework)  
+
+
+支持人员
+-------
+
+> [@Sendya](https://sendya.me/)  
+> [@kookxiang](https://ikk.me/)  
+> [@Acris](https://mrx.one/)  
+> And you!  
+
+
+真诚感谢各位的 Open issue. 
