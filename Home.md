@@ -22,7 +22,7 @@ Shadowsocks Panel Wiki
 > [@Sendya](https://sendya.me/)  
 > [@kookxiang](https://ikk.me/)  
 > [@Acris](https://mrx.one/)  
-> 各位开源的 dalao 们
+> 各位开源的 dalao 们  
 > And you!  
 
 
