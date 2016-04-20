@@ -21,13 +21,13 @@ php index.php install
 请将`nginx`/`apache`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
 [Nginx 配置例子](#set-nginx)
 
-配置`nginx`伪静态规则
+选择1. 配置`nginx`伪静态规则
 ```nginx
 if (!-e $request_filename) {
     rewrite (.*) /index.php last;
 }
 ```
-配置`apache`伪静态规则
+选择2. 配置`apache`伪静态规则
 ```apache
 RewriteEngine On
 
