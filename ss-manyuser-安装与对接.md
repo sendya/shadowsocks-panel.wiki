@@ -45,11 +45,9 @@ pip install cymysql
 ### 2.4 编辑多用户版配置文件
 ```bash
 # 配置 数据库地址,数据库名,端口等.. （修改配置文件等，可按照原文教程进行安装!!  
-$ vim ./Config.py
-# 如果使用的是shadowsocks-rm manyuser,请编辑config.py
+$ vim ./Config.py  # 如果使用的是shadowsocks-rm manyuser,请编辑config.py
 # 测试是否可以正常运行
-$ python server.py
-# 如果使用的是shadowsocks-rm manyuser,请执行python servers.py
+$ python server.py  # 如果使用的是shadowsocks-rm manyuser,请执行python servers.py
 ```
 #### 2.5 多用户版`UDP support manyuser``支持UDP,请注意开放端口  
 #### 2.6 多用户版`shadowsocks-R manyuser`和`shadowsocks-rm manyuser`启动不需要带config.json配置文件
