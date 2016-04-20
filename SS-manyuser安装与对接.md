@@ -1,10 +1,10 @@
 ## 1. 安装Shadowsocks-manyuser服务端
 
-目前支持版本：  原版 `manyuser` , `UDP support manyuser` , `manyuser-rss`  shadowsocks mu，请选其一   
+目前支持版本： `PY交易`, `manyuser` , `UDP support manyuser` , `manyuser-rss`  请选其一   
 尚未支持的版本，请自行修改sql查询字符串即可与面板对接
 ```bash
-# 版本1 （支持udp， 有点小问题，基本上一天会炸一次线程导致连不上数据库无法同步）
-$ git clone -b manyuser https://github.com/sendya/shadowsocks-rm.git
+# 版本1 (支持udp)
+$ git clone -b manyuser https://github.com/Acris/shadowsocks-rm.git
 $ cd shadowsocks-rm/shadowsocks
 
 # 版本2 （原 shadowsocks py manyuser）
@@ -15,6 +15,18 @@ $ cd shadowsocks/shadowsocks
 $ git clone -b manyuser-rss https://github.com/sendya/shadowsocks.git
 $ cd shadowsocks/shadowsocks
 ```
+> 版本1 `shadowsocks-rm`  
+> 由[@Acris](https://github.com/Acris) 提供对接支持  
+> 原作者[@mengskysama](https://github.com/mengskysama/shadowsocks-rm)  
+> 
+> 版本2 `shadowsocks py manyuser`
+> 原作者[@mengskysama](https://github.com/mengskysama/shadowsocks)  
+> 
+> 版本3 `shadowsocks-R manyuser`
+> 原作者[@breakwa11](https://github.com/breakwa11/shadowsocks/tree/manyuser)  
+> 
+> 如果您对 py/c# 等语言较为熟悉，可以尝试自行修改SQL字段来支持本面板，并且真诚希望您能共享出来。  
+> 您的fork链接以及贡献者将在此处显示。
 
 ### 2.1 CentOS:
 ```bash
@@ -70,5 +82,6 @@ WantedBy=multi-user.target
 ## 面板未支持的 shadowsocks manyuser 对接
 
 将`shadowsocks`查询语句  
-`port, u, d, transfer, enable, swtich` 修改对应  
-`port, flow_up, flow_down, transfer, enable`
+`port, u, d, transfer, enable, switch` 修改对应  
+`port, flow_up, flow_down, transfer, enable` 面板已舍弃 `switch`  
+其中 `t` 字段在本面板为 `lastConnTime`
