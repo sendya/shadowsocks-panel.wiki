@@ -81,7 +81,7 @@ WantedBy=multi-user.target
 
 ## 面板未支持的 shadowsocks manyuser 对接
 
-将`shadowsocks`查询语句  
+将`shadowsocks`查询语句(一般存在于文件`dbtransfer.py` 或者 `db_transfer.py`)  
 `port, u, d, transfer, enable, switch` 修改对应  
 `port, flow_up, flow_down, transfer, enable` 面板已舍弃 `switch`  
 其中 `t` 字段在本面板为 `lastConnTime`
