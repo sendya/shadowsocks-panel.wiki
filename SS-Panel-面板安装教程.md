@@ -3,7 +3,7 @@
 # 下载
 $ wget https://github.com/sendya/shadowsocks-panel/releases/download/sspanel-v1.04/shadowsocks-panel-v1.04.zip -O shadowsocks-panel.zip
 # 解压到 /home/wwwroot/shadowsocks-panel/
-$ unzip -o -d /home/wwwroot/ shadowsocks-panel.zip
+$ unzip -o -d /home/wwwroot/shadowsocks-panel/ shadowsocks-panel.zip
 $ cd /home/wwwroot/shadowsocks-panel/
 $ cp ./Data/Config.simple.php ./Data/Config.php
 # 设定 Data 目录读写权限
