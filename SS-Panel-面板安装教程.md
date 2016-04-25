@@ -49,6 +49,21 @@ $ * * * * * /usr/bin/curl https://domain.com/cron
 
 其他
 -----
+### 面板管理员设置
+> 1. 可以在数据库表中`admin`表新增记录 `uid` 为你的账号uid， id无需填写  
+> 2. 在后台 “用户管理” 中编辑用户，选择 `是管理员` 则将此账户设定为管理员  
+> 3. 全新安装的面板系统，默认第一个注册的账户是管理员。  
+
+### 全部账户启用
+```sql
+UPDATE `member` SET enable=1 WHERE 1=1
+```
+### 全部账户设定到期时间
+```sql
+UPDATE `member` SET expireTime=时间戳 WHERE 1=1
+```
+_请将时间戳 替换为unix时间戳（数字）_
+
 <a href="#set-nginx" id="#set-nginx">nginx 配置例子</a>
 ```nginx
 server{
@@ -68,6 +83,7 @@ server{
     }
 }
 ```
+
 <a href="#composer-cdn">composer 国内源</a>
 
 在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载..
