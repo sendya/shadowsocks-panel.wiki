@@ -69,7 +69,7 @@ UPDATE `member` SET expireTime=时间戳 WHERE 1=1
 ```
 _请将时间戳 替换为Unix时间戳（数字）_
 
-<p id="set-nginx">NGINX 配置例子</p>
+<a href="#set-nginx" id="set-nginx">NGINX 配置例子</>
 ```NGINX
 server{
     listen 80;
@@ -95,7 +95,7 @@ server{
 }
 ```
 
-<p>Composer 国内源</p>
+Composer 国内源
 
 在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载..
 ```json
