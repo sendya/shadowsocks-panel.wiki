@@ -26,7 +26,7 @@ php index.php install
 **任何情况出现 `system()` 报错，请允许php函数 system**  
 
 
-请将`NGINX`/`Apache`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
+请将`NGINX`/`Apache`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。  
 [NGINX 配置例子](#set-nginx)
 
 选择1. 配置`NGINX`伪静态规则
@@ -69,7 +69,7 @@ UPDATE `member` SET expireTime=时间戳 WHERE 1=1
 ```
 _请将时间戳 替换为Unix时间戳（数字）_
 
-<p id="#set-nginx">NGINX 配置例子</p>
+<a href="#set-nginx" id="#set-nginx">NGINX 配置例子</a>
 ```NGINX
 server{
     listen 80;
@@ -95,7 +95,7 @@ server{
 }
 ```
 
-<p href="#composer-cdn">Composer 国内源</p>
+<a href="#composer-cdn">Composer 国内源</a>
 
 在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载..
 ```json
