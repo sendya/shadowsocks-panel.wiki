@@ -1,14 +1,22 @@
-将最新的 `releases` 下载并解压  
+获取 `Shadowsocks Panel` 并安装
 ```bash
-# 下载
-$ wget https://github.com/sendya/shadowsocks-panel/releases/download/sspanel-v1.04/shadowsocks-panel-v1.04.zip -O shadowsocks-panel.zip
+# 方式一：克隆最新版本
+cd /home/wwwroot/
+git clone https://github.com/sendya/shadowsocks-panel.git
+cd shadowsocks-panel
+
+# 方式二：下载稳定版本（推荐）
+# 前往 https://github.com/sendya/shadowsocks-panel/releases ，下载最新的release版本（当前版本：v1.04）
+wget https://github.com/sendya/shadowsocks-panel/releases/download/sspanel-v1.04/shadowsocks-panel-v1.04.zip -O shadowsocks-panel.zip
 # 解压到 /home/wwwroot/shadowsocks-panel/
 $ unzip -o -d /home/wwwroot/shadowsocks-panel/ shadowsocks-panel.zip
 $ cd /home/wwwroot/shadowsocks-panel/
-$ cp ./Data/Config.simple.php ./Data/Config.php
+
 # 设定 Data 目录读写权限
 chmod -R 777 ./Data/
-# 配置数据库名及数据库账户密码
+# 复制一份 ./Data/Config.simple.php 为 ./Data/Config.php
+cp ./Data/Config.simple.php ./Data/Config.php
+# 配置数据库名及数据库账户密码(代码最下面)
 vim ./Data/Config.php
 
 # 开始执行自动安装
@@ -19,16 +27,16 @@ php index.php install
 
 
 请将`nginx`/`apache`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
-[Nginx 配置例子](#set-nginx)
+[NGINX 配置例子](#set-nginx)
 
-选择1. 配置`nginx`伪静态规则
-```nginx
+选择1. 配置`NGINX`伪静态规则
+```NGINX
 if (!-e $request_filename) {
     rewrite (.*) /index.php last;
 }
 ```
-选择2. 配置`apache`伪静态规则
-```apache
+选择2. 配置`Apache`伪静态规则
+```Apache
 RewriteEngine On
 
 RewriteCond %{REQUEST_FILENAME} !-d
@@ -39,8 +47,8 @@ RewriteRule ^ index.php [L]
 
 配置`CRON`计划任务
 ```bash
-$ crontab -l
-$ * * * * * /usr/bin/curl https://domain.com/cron
+$ crontab -e
+$ * * * * * /usr/bin/curl https://yourdomain.com/cron
 # 保存退出
 ```
 
@@ -59,10 +67,10 @@ UPDATE `member` SET enable=1 WHERE 1=1
 ```sql
 UPDATE `member` SET expireTime=时间戳 WHERE 1=1
 ```
-_请将时间戳 替换为unix时间戳（数字）_
+_请将时间戳 替换为Unix时间戳（数字）_
 
-<a href="#set-nginx" id="#set-nginx">nginx 配置例子</a>
-```nginx
+<p id="#set-nginx">NGINX 配置例子</p>
+```NGINX
 server{
     listen 80;
     server_name sscat.it www.sscat.it;
@@ -72,16 +80,22 @@ server{
     if (!-e $request_filename) {
         rewrite (.*) /index.php last;
     }
-	root /home/wwwroot/shadowsocks-panel/Public;
-	location ~ .*\.(php|php5)?$  {
+    root /home/wwwroot/shadowsocks-panel/Public;
+
+    location ~ [^/]\.php(/|$) {
+        fastcgi_split_path_info ^(.+?\.php)(/.*)$;
+        if (!-f $document_root$fastcgi_script_name) {
+            return 404;
+        }
         fastcgi_pass 127.0.0.1:9000;
         fastcgi_index index.php;
-        include fastcgi.conf;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        include fastcgi_params;
     }
 }
 ```
 
-<a href="#composer-cdn">composer 国内源</a>
+<p href="#composer-cdn">Composer 国内源</p>
 
 在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载..
 ```json
