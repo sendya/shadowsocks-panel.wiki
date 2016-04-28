@@ -1,4 +1,4 @@
-## 1. 安装Shadowsocks-manyuser服务端
+## 1. 安装shadowsocks manyuser服务端
 
 目前支持版本： `PY交易`, `manyuser` , `UDP support manyuser` , `manyuser-rss`  请选其一   
 尚未支持的版本，请自行修改sql查询字符串即可与面板对接
