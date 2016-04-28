@@ -3,7 +3,7 @@
 目前支持版本： `PY交易`, `manyuser` , `UDP support manyuser` , `manyuser-rss`  请选其一   
 尚未支持的版本，请自行修改sql查询字符串即可与面板对接
 ```bash
-# 版本1 (支持udp)
+# 版本1 (支持udp和自定义加密)
 $ git clone -b manyuser https://github.com/Acris/shadowsocks-rm.git
 $ cd shadowsocks-rm/shadowsocks
 
@@ -15,7 +15,7 @@ $ cd shadowsocks/shadowsocks
 $ git clone -b manyuser-rss https://github.com/sendya/shadowsocks.git
 $ cd shadowsocks/shadowsocks
 ```
-> 版本1 `shadowsocks-rm`  
+> 版本1 `shadowsocks-rm`  支持自定义加密
 > 由[@Acris](https://github.com/Acris) 提供对接支持  
 > 原作者[@mengskysama](https://github.com/mengskysama/shadowsocks-rm)  
 > 
