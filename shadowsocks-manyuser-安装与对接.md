@@ -1,13 +1,11 @@
 ## 1. 安装shadowsocks-rm manyuser服务端
 
-> `shadowsocks-rm manyuser` 支持UDP 支持One-time authentication 支持自定义加密 支持Pro节点  
+> `shadowsocks-rm manyuser` 支持UDP、One-Time-Auth、自定义加密和设置Pro节点等特性  
 > 由 [@Anan Yang](https://github.com/sendya) 和 [@Acris](https://github.com/Acris) 提供支持  
-> GitHub [shadowsocks-rm manyuser](https://github.com/Acris/shadowsocks-rm)
-> 原作者[@mengskysama](https://github.com/mengskysama/shadowsocks-rm)  
+> GitHub地址: [shadowsocks-rm manyuser](https://github.com/Acris/shadowsocks-rm)  
+> 原作者: [@mengskysama](https://github.com/mengskysama/shadowsocks-rm)  
 
-
-### 1.1 获取最新版shadowsocks-rm manyuser:
-
+### 1.1 获取最新版shadowsocks-rm manyuser  
 ```bash
 $ git clone -b manyuser https://github.com/Acris/shadowsocks-rm.git
 $ cd shadowsocks-rm/shadowsocks
@@ -28,14 +26,15 @@ $ apt-get install python-pip python-m2crypto
 pip install cymysql
 ```
 
-### 1.3 编辑配置文件
+### 1.3 编辑配置文件 配置文件可参考[README](https://github.com/Acris/shadowsocks-rm/blob/manyuser/README.md)
 ```bash
-# 配置 数据库地址,数据库名,端口等.. 配置文件可参考[README](https://github.com/Acris/shadowsocks-rm/blob/manyuser/README.md)  
+# 配置 数据库地址,数据库名,端口等..   
 $ vim ./config.py
 # 测试是否可以正常运行
 $ python servers.py
 ```
 #### 注意事项 `shadowsocks-rm manyuser`支持UDP,请注意开放端口  
+
 
 ## 2 配置后台运行脚本  
 ### 2.1 systemd脚本  
@@ -79,6 +78,7 @@ autostart = true
 autorestart = true
 ```
 注意修改command、directory和user
+
 
 ## 其他版本
 
