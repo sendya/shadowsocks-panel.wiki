@@ -15,8 +15,8 @@ $ cd shadowsocks/shadowsocks
 $ git clone -b manyuser-rss https://github.com/sendya/shadowsocks.git
 $ cd shadowsocks/shadowsocks
 ```
-> 版本1 `shadowsocks-rm`  支持自定义加密  
-> 由[@Acris](https://github.com/Acris) 提供对接支持  
+> 版本1 `shadowsocks-rm`  支持自定义加密  支持Pro节点  (推荐)
+> 由 [@Anan Yang](https://github.com/sendya) 和 [@Acris](https://github.com/Acris) 提供支持  
 > 原作者[@mengskysama](https://github.com/mengskysama/shadowsocks-rm)  
 > 
 > 版本2 `shadowsocks py manyuser`  
@@ -28,6 +28,10 @@ $ cd shadowsocks/shadowsocks
 > 如果您对 py/c# 等语言较为熟悉，可以尝试自行修改SQL字段来支持本面板，并且真诚希望您能共享出来。  
 > 您的fork链接以及贡献者将在此处显示。
 
+## shadowsocks-rm 安装教程
+请参考[README](https://github.com/Acris/shadowsocks-rm/blob/manyuser/README.md)
+
+## 其他版本 安装教程
 ### 2.1 CentOS:
 ```bash
 $ yum install m2crypto python-setuptools
@@ -45,9 +49,9 @@ pip install cymysql
 ### 2.4 编辑多用户版配置文件
 ```bash
 # 配置 数据库地址,数据库名,端口等.. （修改配置文件等，可按照原文教程进行安装!!  
-$ vim ./Config.py  # 如果使用的是shadowsocks-rm manyuser,请编辑config.py
+$ vim ./Config.py
 # 测试是否可以正常运行
-$ python server.py  # 如果使用的是shadowsocks-rm manyuser,请执行python servers.py
+$ python server.py
 ```
 #### 2.5 多用户版`UDP support manyuser``支持UDP,请注意开放端口  
 #### 2.6 多用户版`shadowsocks-R manyuser`和`shadowsocks-rm manyuser`启动不需要带config.json配置文件
@@ -82,6 +86,6 @@ WantedBy=multi-user.target
 ## 面板未支持的 shadowsocks manyuser 对接
 
 将`shadowsocks`查询语句(一般存在于文件`dbtransfer.py` 或者 `db_transfer.py`)  
-`port, u, d, transfer, enable, switch` 修改对应  
-`port, flow_up, flow_down, transfer, enable` 面板已舍弃 `switch`  
-其中 `t` 字段在本面板为 `lastConnTime`
+`port, passwd, u, d, t, transfer_enable, enable, switch` 修改对应  
+`port, sspwd, flow_up, flow_down, lastConnTime, transfer, enable` 面板已舍弃 `switch`  
+其中 `user` 表在本面板为 `member`
