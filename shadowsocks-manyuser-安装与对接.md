@@ -77,7 +77,7 @@ user = shadowsocks
 autostart = true
 autorestart = true
 ```
-注意修改command、directory和user
+注意修改command、directory和user后面的参数
 
 
 ## 其他版本
