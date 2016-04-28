@@ -15,14 +15,14 @@ $ cd shadowsocks/shadowsocks
 $ git clone -b manyuser-rss https://github.com/sendya/shadowsocks.git
 $ cd shadowsocks/shadowsocks
 ```
-> 版本1 `shadowsocks-rm`  支持自定义加密
+> 版本1 `shadowsocks-rm`  支持自定义加密  
 > 由[@Acris](https://github.com/Acris) 提供对接支持  
 > 原作者[@mengskysama](https://github.com/mengskysama/shadowsocks-rm)  
 > 
-> 版本2 `shadowsocks py manyuser`
+> 版本2 `shadowsocks py manyuser`  
 > 原作者[@mengskysama](https://github.com/mengskysama/shadowsocks)  
 > 
-> 版本3 `shadowsocks-R manyuser`
+> 版本3 `shadowsocks-R manyuser`  
 > 原作者[@breakwa11](https://github.com/breakwa11/shadowsocks/tree/manyuser)  
 > 
 > 如果您对 py/c# 等语言较为熟悉，可以尝试自行修改SQL字段来支持本面板，并且真诚希望您能共享出来。  
