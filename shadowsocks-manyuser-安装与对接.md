@@ -7,7 +7,7 @@
 
 ### 1.1 获取最新版shadowsocks-rm manyuser  
 ```bash
-$ git clone -b manyuser https://github.com/Acris/shadowsocks-rm.git
+$ git clone https://github.com/Acris/shadowsocks-rm.git
 $ cd shadowsocks-rm/shadowsocks
 ```
 
