@@ -7,7 +7,7 @@ Shadowsocks Panel Wiki
 
 > * [Shadowsocks Panel 面板安装教程](https://github.com/sendya/shadowsocks-panel/wiki/Shadowsocks-Panel-%E9%9D%A2%E6%9D%BF%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)  
 > * [shadowsocks manyuser安装与对接](https://github.com/sendya/shadowsocks-panel/wiki/shadowsocks-manyuser-%E5%AE%89%E8%A3%85%E4%B8%8E%E5%AF%B9%E6%8E%A5)  
-> * [v0.2 v.03 v.04x 迁移 v1.x 教程](https://github.com/sendya/shadowsocks-panel/wiki/v0.2-v.03-v.04x-%E8%BF%81%E7%A7%BB-v1.02-%E6%95%99%E7%A8%8B)  
+> * [v0.2 v.03 v.04x 迁移 v1.x 教程](https://github.com/sendya/shadowsocks-panel/wiki/v0.2-v.03-v.04x-%E8%BF%81%E7%A7%BB-v1.x-%E6%95%99%E7%A8%8B)  
 > * [页面静态资源以及HTTPS支持说明](https://github.com/sendya/shadowsocks-panel/wiki/%E9%A1%B5%E9%9D%A2%E9%9D%99%E6%80%81%E8%B5%84%E6%BA%90%E4%BB%A5%E5%8F%8AHTTPS%E6%94%AF%E6%8C%81%E8%AF%B4%E6%98%8E)   
 > * [程序截图展示](https://sendya.me/archives/sspanel-begin.html#pic)
 
