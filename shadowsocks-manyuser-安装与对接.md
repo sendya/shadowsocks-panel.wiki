@@ -1,6 +1,6 @@
 ## 1. 安装shadowsocks-rm manyuser服务端
 
-> `shadowsocks-rm manyuser` 支持UDP、One-Time-Auth、自定义加密和设置Pro节点等特性  
+> `shadowsocks-rm manyuser` 支持UDP、One-Time-Auth、自定义加密和设置Pro节点等特性(需要shadowsocks-panel版本大于v1.10)  
 > 由 [@Anan Yang](https://github.com/sendya) 和 [@Acris](https://github.com/Acris) 提供支持  
 > GitHub地址: [shadowsocks-rm manyuser](https://github.com/Acris/shadowsocks-rm)  
 > 原作者: [@mengskysama](https://github.com/mengskysama/shadowsocks-rm)  
