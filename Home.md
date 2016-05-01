@@ -25,5 +25,6 @@ Shadowsocks Panel Wiki
 > 各位开源的 dalao 们  
 > And you!  
 
+讨论Q群： [点击链接加入群【Shadowsocks-Panel Developer】](http://jq.qq.com/?_wv=1027&k=2JjFo6Y)
 
 真诚感谢各位的 Open issue. 
