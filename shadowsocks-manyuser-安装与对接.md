@@ -33,8 +33,10 @@ $ vim ./config.py
 # 测试是否可以正常运行
 $ python servers.py
 ```
-#### 注意事项 `shadowsocks-rm manyuser`支持UDP,请注意开放端口  
-
+#### 注意事项  
+- `shadowsocks-rm manyuser`支持UDP,请注意开放端口  
+- 如果服务端日志出现`error: too many open files`，则需要对服务端进行优化。[Optimizing Shadowsocks](https://github.com/shadowsocks/shadowsocks/wiki/Optimizing-Shadowsocks)  
+- 如果要使用 salsa20 或 chacha20 或 chacha20-ietf 算法，请安装 [libsodium](https://github.com/jedisct1/libsodium)  
 
 ## 2 配置后台运行脚本  
 ### 2.1 systemd脚本  
