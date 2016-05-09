@@ -1,6 +1,6 @@
 ### 前言
-> 1. 使用 `lnmp.org` 一键包，出现的任何环境问题请不要发`issue`，若无法更换环境请自行解决问题。
-> 2. 出现问题时，请查询 `WIKI` 与 `issues` 已关闭或正开启的问题，不要重复`issue` 否则直接`close issue`
+> 1. 使用`lnmp.org`一键包环境，出现的任何`环境问题`请自行解决问题。
+> 2. 出现问题时，请查询 `WIKI` 与 `issues` 已关闭或开启的问题，不要重复`issue`
 > 3. 若都无法解决可发`邮件`或`issue`或者`QQ交流群（可能最快速有回复）` 。
 
 ### 安装教程
@@ -114,3 +114,7 @@ server{
     }
    }
 ```
+
+### lnmp
+* [安装教程(CentOS7)(需要有动手能力)](https://sendya.me/archives/centos7-nginx-php-mariadb-mysql-install.html)  
+* [LinuxEye提供的一键环境](https://oneinstack.com/)
