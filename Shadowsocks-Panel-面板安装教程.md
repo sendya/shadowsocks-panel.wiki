@@ -51,7 +51,7 @@ RewriteRule ^ index.php [L]
 ```
 
 
-配置`CRON`计划任务
+在确定程序能正常访问之后，在进行`CRON`计划任务配置
 ```bash
 $ crontab -e
 $ * * * * * /usr/bin/curl https://yourdomain.com/cron
