@@ -116,7 +116,7 @@ server{
 ```
 
 ### lnmp
-* [安装教程(CentOS7)(需要有动手能力)](https://sendya.me/archives/centos7-nginx-php-mariadb-mysql-install.html)  
+* [安装教程(CentOS7)(需要有动手能力)](https://github.com/sendya/shadowsocks-panel/wiki/CentOS7-LNMP%E7%8E%AF%E5%A2%83)  
 * [LinuxEye提供的一键环境](https://oneinstack.com/)
 
 (oneinstack安装的环境需要修改 `/usr/local/php/etc/php.d/ext-opcache.ini` 文件，将值 `opcache.save_comments=1` 修改保存，并且重启`php-fpm`)
