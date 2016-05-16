@@ -27,7 +27,7 @@ chmod -R 777 ./Data/
 vim ./Data/Config.php
 
 # 开始执行自动安装
-php index.php install
+php -d disable_functions='' index.php install
 ```
 **任何情况出现 `Permission denied` 请对该文件设定权限**  
 **任何情况出现 `system()` 报错，请允许php函数 system**  
