@@ -20,7 +20,7 @@ rpm -ivh https://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-6.noarc
 rpm -ivh https://dl.iuscommunity.org/pub/ius/stable/CentOS/7/x86_64/ius-release-1.0-14.ius.centos7.noarch.rpm
 ```
 
-## 加载`MariaDB`源
+## 添加`MariaDB`源
 [MariaDB](http://mariadb.org)的yum源使用官方提供的源地址
 官方没提供rpm来直接导入,需要手动创建repo文件
 
