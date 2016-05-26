@@ -29,6 +29,10 @@ vim ./Data/Config.php
 # 开始执行自动安装
 php index.php install
 ```
+**执行安装命令后直到看到此内容，才代表安装成功**
+
+> All done~ Cheers! open site: http://yourdomain.com/
+
 **任何情况出现 `Permission denied` 请对该文件设定权限**  
 **任何情况出现 `system()` 报错，请允许php函数 system**  
 
