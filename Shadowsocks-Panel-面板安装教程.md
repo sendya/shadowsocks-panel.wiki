@@ -13,8 +13,8 @@ git clone https://github.com/sendya/shadowsocks-panel.git
 cd shadowsocks-panel
 
 # 方式二：下载稳定版本（推荐）
-# 前往 https://github.com/sendya/shadowsocks-panel/releases ，下载最新的release版本（当前版本：v1.17）
-wget https://github.com/sendya/shadowsocks-panel/archive/sspanel-v1.17.zip -O shadowsocks-panel.zip
+# 前往 https://github.com/sendya/shadowsocks-panel/releases ，下载最新的release版本（当前版本：v1.18）
+wget https://github.com/sendya/shadowsocks-panel/archive/sspanel-v1.18.zip -O shadowsocks-panel.zip
 # 解压到 /home/wwwroot/shadowsocks-panel/
 $ unzip -o -d /home/wwwroot/shadowsocks-panel/ shadowsocks-panel.zip
 $ cd /home/wwwroot/shadowsocks-panel/
@@ -27,7 +27,7 @@ chmod -R 777 ./Data/
 vim ./Data/Config.php
 
 # 开始执行自动安装
-php -d disable_functions='' index.php install
+php index.php install
 ```
 **任何情况出现 `Permission denied` 请对该文件设定权限**  
 **任何情况出现 `system()` 报错，请允许php函数 system**  
