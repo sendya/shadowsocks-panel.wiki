@@ -39,7 +39,7 @@ $ python servers.py
 - 如果要使用 salsa20 或 chacha20 或 chacha20-ietf 算法，请安装 [libsodium](https://github.com/jedisct1/libsodium)  
 
 ## 2 配置后台运行脚本  
-### 2.1 systemd脚本  
+### 2.1 systemd脚本 （[这是什么?](http://baike.baidu.com/link?url=-w87ile8y2S_CHdMpe7STgnMHlKHf7bROneUBHI1i9q1Cx2w2ejsmwPORAcb9ox5-gK77sCc76rLvVawruXFW_)）
 提供一个 `systemd` 服务脚本，写进 `/etc/systemd/system/shadowsocks-py.service` 即可，需要修改其中的运行用户组以及运行路径  
 ```systemd
 [Unit]
@@ -66,7 +66,7 @@ WantedBy=multi-user.target
 `WorkingDirectory=/home/shadowsocks-rm/shadowsocks` , `ExecStart=后面参数` , `Environment=后面参数`
 
 ### 2.2 supervisor进程守护  
-#### 2.2.1 安装supervisor  
+#### 2.2.1 安装supervisor  （[这是什么?](http://www.tuicool.com/articles/Ejm2u2)）
 `apt-get install supervisor`
 
 #### 2.2.2 添加配置文件
