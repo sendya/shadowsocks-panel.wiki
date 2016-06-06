@@ -37,7 +37,7 @@ php index.php install
 **任何情况出现 `system()` 报错，请允许php函数 system**  
 
 
-请将`NGINX`/`Apache`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录。
+请将`NGINX`/`Apache`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录（程序入口在 `/Public/index.php` 而非 `/index.php`）。
 
 选择1. 配置`NGINX`伪静态规则
 ```NGINX
