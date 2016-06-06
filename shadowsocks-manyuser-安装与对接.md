@@ -40,7 +40,7 @@ $ python servers.py
 
 ## 2 配置后台运行脚本  
 ### 2.1 systemd脚本 （[这是什么?](http://baike.baidu.com/link?url=-w87ile8y2S_CHdMpe7STgnMHlKHf7bROneUBHI1i9q1Cx2w2ejsmwPORAcb9ox5-gK77sCc76rLvVawruXFW_)）
-提供一个 `systemd` 服务脚本，写进 `/etc/systemd/system/shadowsocks-py.service` 即可，需要修改其中的运行用户组以及运行路径  
+提供一个 `systemd` 服务脚本，写进 `/etc/systemd/system/shadowsocks-rm.service` 即可，需要修改其中的运行用户组以及运行路径  
 ```systemd
 [Unit]
 Description=Shadowsocks Proxy Services(shadowsocks-rm manyuser)
