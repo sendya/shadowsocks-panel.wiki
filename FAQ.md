@@ -1,0 +1,46 @@
+Q. 执行安装命令时报如下错误怎么办?
+
+> **FAILED! system() or exec() function is disabled!**  
+> **Please run command:** php -d disable_functions='' index.php install
+
+请按照提示执行命令： `php -d disable_functions='' index.php install` 即可  
+
+Q. 执行报错
+
+> **Failed to migrate database, you can try it manually:** ./Package/bin/phinx migrate
+
+请运行命令： `./Package/bin/phinx migrate`
+
+Q. 计划任务配置了后台没执行怎么办?
+
+> 1. 检查是否启动了`crond`服务  
+> 2. 检查是否`cron` 配置域名/cron 地址错误  
+> 3. 若开启了`https` 请一定要修改`cron`地址为`https`的地址  
+> 4. 使用浏览器手动放问 `domain.com/cron` 看是否返回 `ok`，若报错，请提交报错信息。  
+
+Q. 新安装的面板默认管理员是?
+
+> 1. 程序没有默认管理员，第一个注册的账户会成为管理员。  
+> 2. 管理员可以在后台`用户管理`中 设定用户为管理员 或者在数据库表`admin`中 新增记录`uid`字段为`用户uid`  
+
+Q. 程序邮件系统怎么配置?
+
+> 后台管理 系统管理 邮件系统  
+> 请选择一种适合的邮件发送方式  
+> 目前支持： **标准SMTP**, **PHP内置函数**, **MailGun代发**, **阿里云邮件列队**  
+> 配置完毕后请进行一次 `测试邮件发送` 测试邮件有2封，若只收到一封，请查看计划任务是否正常运行  
+
+Q. 如何 关闭/开启 注册邮箱验证
+
+> 后台管理 系统设置 注册邮件验证 开关 关闭即可。
+
+Q. 套餐等级流量如何配置
+
+> 后台管理 系统设置 ，最低单位 `GB` 不建议设定为 `0`  
+
+Q. 账户到期了或者流量超过了会自动停用吗?
+
+> 账户到期/超过流量时，一般5分钟左右，系统会将该账户临时停用，并发送一条**到期提示邮件**给用户
+
+
+_其余待补充_
