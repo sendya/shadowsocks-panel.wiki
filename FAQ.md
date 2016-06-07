@@ -42,5 +42,13 @@ Q. 账户到期了或者流量超过了会自动停用吗?
 
 > 账户到期/超过流量时，一般5分钟左右，系统会将该账户临时停用，并发送一条**到期提示邮件**给用户
 
+Q. 访问网站显示如下内容怎么解决?
+
+> Sorry, This page is not available due to incorrect server configuration.
+
+答：
+> 请修改 nginx 配置文件中， 站点根目录 `root` 路径为`shadowsocks-panel/Public` 而不是 根目录。  
+> 注意！`Public` 下的 `index.php` 为站点入口，不是 `shadowsocks-panel/index.php`！
+
 
 _其余待补充_
