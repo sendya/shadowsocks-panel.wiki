@@ -50,5 +50,12 @@ Q. 访问网站显示如下内容怎么解决?
 > 请修改 nginx 配置文件中， 站点根目录 `root` 路径为`shadowsocks-panel/Public` 而不是 根目录。  
 > 注意！`Public` 下的 `index.php` 为站点入口，不是 `shadowsocks-panel/index.php`！
 
+Q. 可以从 `orvice/ss-panel` 迁移到本面板吗?
+
+> 不行，暂不支持。
+
+Q. 可以导出卡号和邀请码吗?
+
+> 后台 卡号管理列表/邀请码列表 新增按钮旁边有一个 `XLS按钮` 单击即可导出列表的内容。
 
 _其余待补充_
