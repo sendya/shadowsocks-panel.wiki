@@ -10,7 +10,7 @@ Shadowsocks Panel Wiki
 > * [v0.2 v.03 v.04x 迁移 v1.x 教程](https://github.com/sendya/shadowsocks-panel/wiki/v0.2-v.03-v.04x-%E8%BF%81%E7%A7%BB-v1.x-%E6%95%99%E7%A8%8B)  
 > * [常见问题与解答(FAQ)](https://github.com/sendya/shadowsocks-panel/wiki/FAQ)  
 > * [页面静态资源以及HTTPS支持说明](https://github.com/sendya/shadowsocks-panel/wiki/%E9%A1%B5%E9%9D%A2%E9%9D%99%E6%80%81%E8%B5%84%E6%BA%90%E4%BB%A5%E5%8F%8AHTTPS%E6%94%AF%E6%8C%81%E8%AF%B4%E6%98%8E)   
-> * [CentOS7 LNMP环境](https://github.com/sendya/shadowsocks-panel/wiki/CentOS7-LNMP%E7%8E%AF%E5%A2%83)  
+> * [CentOS7 LNMP环境](https://github.com/sendya/shadowsocks-panel/wiki/CentOS7-LNMP%E7%8E%AF%E5%A2%83,NGINX%E9%85%8D%E7%BD%AE%E9%9D%A2%E6%9D%BFconf)  
 > * [程序截图展示](https://sendya.me/archives/sspanel-begin.html#pic)
 
 欢迎各位对 Wiki 的补充，代码问题/Bug 提交，新功能追加，意见等。
