@@ -26,7 +26,7 @@ chmod -R 777 ./Data/
 # 配置数据库名及数据库账户密码(代码最下面)
 vim ./Data/Config.php
 
-# 开始执行自动安装
+# 开始执行自动安装，如果没开放php函数权限，可用此命令 php -d disable_functions='' index.php install
 php index.php install
 ```
 **执行安装命令后直到看到此内容，才代表安装成功**
