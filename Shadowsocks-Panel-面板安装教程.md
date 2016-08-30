@@ -1,9 +1,9 @@
-### 前言
+### 1. 前言
 > 1. 使用`lnmp.org`一键包环境，出现的任何`环境问题`请自行解决问题。
 > 2. 出现问题时，请查询 `WIKI` 与 `issues` 已关闭或开启的问题，不要重复`issue`
 > 3. 若都无法解决可发`邮件`或`issue`或者`QQ交流群（可能最快速有回复）` 。
 
-### 安装教程
+### 2. 安装面板步骤
 
 获取 `Shadowsocks Panel` 并安装
 ```bash
@@ -39,6 +39,8 @@ php index.php install
 
 请将`NGINX`/`Apache`的 网站根目录路径指向到 `Public` 而不是 `shadowsocks-panel` 目录（程序入口在 `/Public/index.php` 而非 `/index.php`）。
 
+### 3. 配置路由规则
+
 选择1. 配置`NGINX`伪静态规则
 ```NGINX
 if (!-e $request_filename) {
@@ -54,7 +56,6 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^ index.php [L]
 ```
 
-
 在确定程序能正常访问之后，在进行`CRON`计划任务配置
 ```bash
 $ crontab -e
@@ -64,23 +65,23 @@ $ * * * * * /usr/bin/curl https://yourdomain.com/cron
 
 其他
 -----
-### 面板管理员设置
+### 4. 面板管理员设置
 > 1. 可以在数据库表中`admin`表新增记录 `uid` 为你的账号uid， id无需填写  
 > 2. 在后台 “用户管理” 中编辑用户，选择 `是管理员` 则将此账户设定为管理员  
 > 3. 全新安装的面板系统，默认第一个注册的账户是管理员。  
 > 4. 本程序不支持 `SendCloud` 请使用标准`SMTP`邮件 或者 `MailGun`
 
-### 全部账户启用
+### 5. 全部账户启用
 ```sql
 UPDATE `member` SET enable=1 WHERE 1=1
 ```
-### 全部账户设定到期时间
+### 6. 全部账户设定到期时间
 ```sql
 UPDATE `member` SET expireTime=时间戳 WHERE 1=1
 ```
 _请将时间戳 替换为Unix时间戳（数字）_
 
-### NGINX 配置示例
+### 7. NGINX 配置示例
 ```NGINX
 server{
     listen 80;
@@ -106,16 +107,17 @@ server{
 }
 ```
 
-### 服务端支持相关
+### 8. 服务端支持相关
 > 本面板推荐使用 `shadowsocks-rm`  
 > 若您要使用 `ssr` 请使用本项目内链接提供的 `ssr` 对接版本  
 > (嫌版本旧请自行对接，方法看最下面)  
 > 面板不支持 `ssr` 在线设置混淆，请直接在服务端设定完毕，将参数写在节点信息中  
 > 请不要发任何 `ssr` 相关 `issue` 至本项目。  
 
-### 更换 Composer 国内源
+### 9. 更换 Composer 国内源
 
-在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载..
+如果你面板安装在国内主机上  
+可在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载
 ```json
 ,
    "repositories": {
@@ -126,13 +128,13 @@ server{
    }
 ```
 
-### lnmp 一键环境
+### 10. lnmp 一键环境
 * [安装教程(CentOS7)(需要有动手能力)](https://github.com/sendya/shadowsocks-panel/wiki/CentOS7-LNMP%E7%8E%AF%E5%A2%83,NGINX%E9%85%8D%E7%BD%AE%E9%9D%A2%E6%9D%BFconf)  
-* [LinuxEye提供的一键环境](https://oneinstack.com/)
+* [LinuxEye提供的一键环境oneinstack](https://oneinstack.com/)
 
 (oneinstack安装的环境需要修改 `/usr/local/php/etc/php.d/ext-opcache.ini` 文件，将值 `opcache.save_comments=1` 修改保存，并且重启`php-fpm`)
 
-### 未支持的服务端对接
+### a. 未支持的服务端对接
 
 尚未支持的shadowsocks manyuser版本，请自行修改sql查询字符串即可与面板对接
 
