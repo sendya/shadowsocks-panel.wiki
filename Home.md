@@ -5,6 +5,9 @@ Shadowsocks Panel Wiki
 > gravatar科大镜像站挂了  
 > 请手动修改`shadowsocks-panel/Library/Helper/Utils.php`第`71`行为 `$url = $host[2];`  
 > 如果觉得这个cdn慢，可以修改地址为`https://cdn.v2ex.co/gravatar/`  
+>  
+> 使用`1.0.9x`版本以上若找不到资源文件或大部分页面打开显示异常，浏览器控制台输出404等问题  
+> **请自行查看本项目 `releases` 发布说明！**
 
 目前程序最新版本： v1.2.0.B
   
