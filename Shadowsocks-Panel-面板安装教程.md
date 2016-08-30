@@ -131,3 +131,12 @@ server{
 * [LinuxEye提供的一键环境](https://oneinstack.com/)
 
 (oneinstack安装的环境需要修改 `/usr/local/php/etc/php.d/ext-opcache.ini` 文件，将值 `opcache.save_comments=1` 修改保存，并且重启`php-fpm`)
+
+### 未支持的服务端对接
+
+尚未支持的shadowsocks manyuser版本，请自行修改sql查询字符串即可与面板对接
+
+将shadowsocks查询语句(一般存在于文件dbtransfer.py 或者 db_transfer.py)  
+port, passwd, u, d, t, transfer_enable, enable, switch 修改对应  
+port, sspwd, flow_up, flow_down, lastConnTime, transfer, enable 面板已舍弃 switch  
+其中 user 表在shadowsocks-panel中为 member  
