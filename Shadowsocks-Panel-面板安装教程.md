@@ -136,7 +136,7 @@ server{
 
 尚未支持的shadowsocks manyuser版本，请自行修改sql查询字符串即可与面板对接
 
-将shadowsocks查询语句(一般存在于文件dbtransfer.py 或者 db_transfer.py)  
-port, passwd, u, d, t, transfer_enable, enable, switch 修改对应  
-port, sspwd, flow_up, flow_down, lastConnTime, transfer, enable 面板已舍弃 switch  
-其中 user 表在shadowsocks-panel中为 member  
+将shadowsocks查询语句(一般存在于文件`dbtransfer.py` 或者 `db_transfer.py`)  
+`port, passwd, u, d, t, transfer_enable, enable, switch` 修改对应  
+`port, sspwd, flow_up, flow_down, lastConnTime, transfer, enable` 面板已舍弃 `switch`  
+其中 `user` 表在shadowsocks-panel中为 `member`  
