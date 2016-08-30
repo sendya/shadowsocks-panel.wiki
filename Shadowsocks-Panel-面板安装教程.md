@@ -106,6 +106,12 @@ server{
 }
 ```
 
+### 服务端支持相关
+> 本面板推荐使用 `shadowsocks-rm`
+> 若您要使用 `ssr` 请使用本项目内链接提供的 `ssr` 对接版本(嫌版本旧请自行对接，方法看最下面)
+> 面板不支持 `ssr` 在线设置混淆，请直接在服务端设定完毕，将参数写在节点信息中
+> 请不要发任何 `ssr` 相关 `issue` 至本项目。
+
 ### 更换 Composer 国内源
 
 在根目录文件 `composer.json` 内最底部的 `}` 之内添加下面这一段。即可在国内享受快速的`composer`下载..
@@ -119,7 +125,7 @@ server{
    }
 ```
 
-### lnmp
+### lnmp 一键环境
 * [安装教程(CentOS7)(需要有动手能力)](https://github.com/sendya/shadowsocks-panel/wiki/CentOS7-LNMP%E7%8E%AF%E5%A2%83,NGINX%E9%85%8D%E7%BD%AE%E9%9D%A2%E6%9D%BFconf)  
 * [LinuxEye提供的一键环境](https://oneinstack.com/)
 
