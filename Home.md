@@ -10,7 +10,10 @@ Shadowsocks Panel Wiki
 > **请自行查看本项目 `releases` 发布说明！**
 
 目前程序最新版本： v1.2.0.B
-  
+
+
+### **视频安装教程：https://www.youtube.com/watch?v=OCkxLImMkTE**
+
 **目录导航：**
 
 > * [Shadowsocks Panel 面板安装教程](https://github.com/sendya/shadowsocks-panel/wiki/Shadowsocks-Panel-%E9%9D%A2%E6%9D%BF%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)  
