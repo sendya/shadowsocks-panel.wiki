@@ -18,7 +18,7 @@ Shadowsocks Panel Wiki
 > * [常见问题与解答(FAQ)](https://github.com/sendya/shadowsocks-panel/wiki/FAQ)  
 > * [页面静态资源以及HTTPS支持说明](https://github.com/sendya/shadowsocks-panel/wiki/%E9%A1%B5%E9%9D%A2%E9%9D%99%E6%80%81%E8%B5%84%E6%BA%90%E4%BB%A5%E5%8F%8AHTTPS%E6%94%AF%E6%8C%81%E8%AF%B4%E6%98%8E)   
 > * [CentOS7 LNMP环境](https://github.com/sendya/shadowsocks-panel/wiki/CentOS7-LNMP%E7%8E%AF%E5%A2%83,NGINX%E9%85%8D%E7%BD%AE%E9%9D%A2%E6%9D%BFconf)  
-> * [程序截图展示](https://sendya.me/ss-panel-begin/)
+> * [程序截图展示](https://www.sendya.me/ss-panel-begin/)
 
 欢迎各位对 Wiki 的补充，代码问题/Bug 提交，新功能追加，意见等。
  
