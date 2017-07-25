@@ -10,7 +10,7 @@ Shadowsocks Panel Wiki
 > 只需要 `git clone` master 分支并执行 `php index.php install` 即可完成，当提示是否安装资源文件时，选择输入 `y` 即可自动安装资源
 
 
-目前程序最新版本： v1.2.0.B
+目前程序最新版本： v1.3.0
 
 
 ### **视频安装教程：https://www.youtube.com/watch?v=OCkxLImMkTE**
