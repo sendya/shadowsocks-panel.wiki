@@ -79,6 +79,23 @@ Q. 可以导出卡号和邀请码吗?
 
 > 后台 卡号管理列表/邀请码列表 新增按钮旁边有一个 `XLS按钮` 单击即可导出列表的内容。
 
+Q. 安装时出现下载资源错误怎么办？
+在执行 php index.php install过程中，最后一步会询问是否下载一个资源文件。输入y后，有时会出现下载超时错误：
+Do you want to install a resource file? (y or n): y
+Now installing resources...
+Deleting old resources...  
+Done.
+Downloading resources...
+FAILED!
+Operation timed out after 9817 milliseconds with 2424642 out of 3789067 bytes received
+FAILED
+Downloading...FAILED!
+Operation timed out after 9200 milliseconds with 2880344 out of 3789067 bytes received
+表明资源文件未下载完就超时了。
+> 这是因为 index.php 中的download函数中为curl设置的超时时间只有10秒，在网速比较慢的时候，下载资源文件超过10秒就会出现这个错误。
+> 解决方法是在 index.php 中搜索这样一行代码
+>     curl_setopt($ch, CURLOPT_TIMEOUT, 10);
+> 将其中的“10”改为比较大的数字，比如60。这样，超时时间就从10秒变为60秒了。
 
 -----------
 猎奇问题合集  
