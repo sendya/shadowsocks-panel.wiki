@@ -15,9 +15,10 @@ rpm -ivh http://nginx.org/packages/centos/7/noarch/RPMS/nginx-release-centos-7-0
 PHP的源使用 `php.net` 官方推荐源: [iuscommunity(ius)](https://iuscommunity.org)  
 请直接执行下面命令安装rpm  
 ```bash
-rpm -ivh https://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-7.noarch.rpm
-
-rpm -ivh https://dl.iuscommunity.org/pub/ius/stable/CentOS/7/x86_64/ius-release-1.0-14.ius.centos7.noarch.rpm
+yum -y install epel-release > /dev/null
+rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7 > /dev/null
+curl -sS https://setup.ius.io/ | bash > /dev/null
+rpm --import /etc/pki/rpm-gpg/IUS-COMMUNITY-GPG-KEY > /dev/null
 ```
 
 ## 添加`MariaDB`源
